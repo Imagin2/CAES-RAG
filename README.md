@@ -392,10 +392,12 @@ This is an academic research project. For questions or collaboration:
 - Open an issue on GitHub
 - Contact: amira.boudaoud@efrei.net
 - or : Ghofrane.ben-rhaiem@efrei.net
+- or: ibrahimsadeck57@gmail.com
 
 ## License
 
-This project is part of academic research conducted at efrei research Lab in partnership with IFCE.
+This project is licensed under the Apache License 2.0.
+See the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
