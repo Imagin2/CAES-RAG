@@ -1,4 +1,4 @@
-# KnowledgeBasedRAG: Multi-Pipeline RAG for Olympic Equestrian Sports
+# CAES-RAG : Multi-Pipeline RAG for Olympic Equestrian Sports
 
 A natural language system for querying Olympic equestrian sports data across three independent RAG pipelines, with a Fusion layer for comparative evaluation. Built in partnership with the Institut Français du Cheval et de l'Équitation (IFCE).
 
